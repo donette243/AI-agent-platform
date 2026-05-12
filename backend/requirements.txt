@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi
+uvicorn
+pydantic
+python-multipart
+qdrant-client
+torch==2.4.1+cpu
+transformers==4.46.3
+sentence-transformers==3.3.1
+ollama
+redis
+httpx
+streamlit
+pytest
